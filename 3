@@ -1,0 +1,48 @@
+justice_league = [
+    "Superman",
+    "Batman",
+    "Wonder Woman",
+    "Flash",
+    "Aquaman",
+    "Green Lantern"
+]
+
+print("Number of members:", len(justice_league))
+
+justice_league.extend(["Batgirl", "Nightwing"])
+
+print("After adding:", justice_league)
+
+
+justice_league.remove("Wonder Woman")
+justice_league.insert(0, "Wonder Woman")
+
+print("New leader:", justice_league)
+
+
+justice_league.remove("Flash")
+justice_league.remove("Green Lantern")
+
+index = justice_league.index("Aquaman")
+
+justice_league.insert(index + 1, "Green Lantern")
+justice_league.insert(index + 2, "Flash")
+
+print("After separating:", justice_league)
+
+justice_league = [
+    "Cyborg",
+    "Shazam",
+    "Hawkgirl",
+    "Martian Manhunter",
+    "Green Arrow"
+]
+
+print("New team:", justice_league)
+
+
+justice_league.sort()
+
+print("Alphabetical order:", justice_league)
+
+print("New leader:", justice_league[0])
