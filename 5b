@@ -1,0 +1,25 @@
+completed = 0
+
+while completed < 100:
+
+    print("Do 10 jumping jacks")
+
+    completed += 10
+
+    print("Completed:", completed)
+
+    if completed == 100:
+        print("Congratulations! You completed the workout.")
+        break
+
+    tired = input("Are you tired? (yes/no): ").lower()
+
+    if tired == "yes" or tired == "y":
+
+        skip = input("Do you want to skip remaining sets? (yes/no): ").lower()
+
+        if skip == "yes" or skip == "y":
+            print("You completed a total of", completed, "jumping jacks.")
+            break
+
+    print("Remaining:", 100 - completed)
